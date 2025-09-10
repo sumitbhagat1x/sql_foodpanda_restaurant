@@ -11,7 +11,7 @@ _Analysing Restaurant data to drive insights to help the business by using SQL_
 - <a href="#dataset">Dataset</a>
 - <a href="#tools--technologies">Tools & Technologies</a>
 - <a href="#project-structure">Project Structure</a>
-- <a href="#key-findings"> Key Findings</a>
+- <a href="#research-questions--key-findings"> Key Findings</a>
 - <a href="#author--contact">Author & Contact</a>
 
 ---

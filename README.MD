@@ -1,7 +1,7 @@
 
 # 🧾 Performance of the Restaurant 
 
-_Analyzing Restaurant data to drive insights to help business by using MySQL database._
+_Analysing Restaurant data to drive insights to help the business by using SQL_
 
 ---
 
